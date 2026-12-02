@@ -6,8 +6,6 @@ La ciudad es un **grafo dirigido y ponderado**. Las sedes (hospitales, bomberos 
 
 **Integrantes:** ______________________  **Grupo:** ______
 
-![Tres emergencias simultáneas](docs/tres-emergencias.png)
-
 ---
 
 ## Requisitos
@@ -142,10 +140,6 @@ src/test/java/…                    pruebas JUnit (13 pruebas)
 | 10 | Navegación circular | «Siguiente» en el último vuelve al primero y «Anterior» en el primero va al último. |
 
 **Caso "sin ruta":** marcar *Modo prueba*, pulsar *Nueva simulación* y generar emergencias. Las intersecciones marcadas como *sin entrada* o *sin salida* producen los resultados «Sin ruta de ida» o «Sin ruta de regreso», y el programa sigue funcionando.
-
-![Modo prueba: emergencias sin ruta](docs/modo-prueba-sin-ruta.png)
-
-![Historial](docs/historial.png)
 
 ## Pruebas automáticas
 
