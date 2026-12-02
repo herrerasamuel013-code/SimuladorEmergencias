@@ -4,7 +4,7 @@ Proyecto del curso **Análisis de Algoritmos** (Java + NetBeans).
 
 La ciudad es un **grafo dirigido y ponderado**. Las sedes (hospitales, bomberos y policía), los incidentes y los recorridos de las unidades funcionan sobre ese grafo. Las rutas se calculan con **Dijkstra**, cada emergencia se atiende en su propio **hilo** y las emergencias atendidas se guardan en una **lista circular doblemente enlazada** programada desde cero.
 
-**Integrantes:** ______________________  **Grupo:** ______
+**Integrantes:** Samuel Herrera Campos  **Grupo:** ______
 
 ---
 
